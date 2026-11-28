@@ -4,6 +4,7 @@ A curated collection of daily software engineering notes, code snippets, web dev
 
 ## 📌 Recent Notes
 <!-- RECENT_NOTES_START -->
+- `[2026-11-29]` [Js Event Loop Microtasks](notes/2026-11-29_0126-js-event-loop-microtasks.md)
 - `[2026-11-28]` [Arch Outbox Pattern](notes/2026-11-28_1956-arch-outbox-pattern.md)
 - `[2026-11-28]` [Security Constant Time Comparison](notes/2026-11-28_1616-security-constant-time-comparison.md)
 - `[2026-11-28]` [Postgres Composite Indexes](notes/2026-11-28_0703-postgres-composite-indexes.md)
@@ -13,7 +14,6 @@ A curated collection of daily software engineering notes, code snippets, web dev
 - `[2026-11-27]` [Linux Ss Lsof Network Debug](notes/2026-11-27_0736-linux-ss-lsof-network-debug.md)
 - `[2026-11-27]` [Linux Io Inspection Iotop](notes/2026-11-27_0047-linux-io-inspection-iotop.md)
 - `[2026-11-26]` [Python Asyncio Taskgroup](notes/2026-11-26_2051-python-asyncio-taskgroup.md)
-- `[2026-11-26]` [Docker Layer Caching](notes/2026-11-26_1655-docker-layer-caching.md)
 <!-- RECENT_NOTES_END -->
 
 ## 🛠️ Topics Covered
