@@ -4,6 +4,7 @@ A curated collection of daily software engineering notes, code snippets, web dev
 
 ## 📌 Recent Notes
 <!-- RECENT_NOTES_START -->
+- `[2026-12-02]` [Security Constant Time Comparison](notes/2026-12-02_1141-security-constant-time-comparison.md)
 - `[2026-12-02]` [Api Cursor Pagination](notes/2026-12-02_0056-api-cursor-pagination.md)
 - `[2026-12-01]` [Python Slots Optimization](notes/2026-12-01_1355-python-slots-optimization.md)
 - `[2026-12-01]` [Api Idempotency Keys](notes/2026-12-01_1058-api-idempotency-keys.md)
@@ -13,7 +14,6 @@ A curated collection of daily software engineering notes, code snippets, web dev
 - `[2026-11-29]` [Security Constant Time Comparison](notes/2026-11-29_2020-security-constant-time-comparison.md)
 - `[2026-11-29]` [Ts Satisfies Operator](notes/2026-11-29_1612-ts-satisfies-operator.md)
 - `[2026-11-29]` [Js Event Loop Microtasks](notes/2026-11-29_0126-js-event-loop-microtasks.md)
-- `[2026-11-28]` [Arch Outbox Pattern](notes/2026-11-28_1956-arch-outbox-pattern.md)
 <!-- RECENT_NOTES_END -->
 
 ## 🛠️ Topics Covered
