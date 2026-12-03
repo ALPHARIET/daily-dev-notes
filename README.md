@@ -4,6 +4,7 @@ A curated collection of daily software engineering notes, code snippets, web dev
 
 ## 📌 Recent Notes
 <!-- RECENT_NOTES_START -->
+- `[2026-12-04]` [Algo Sliding Window Pattern](notes/2026-12-04_0113-algo-sliding-window-pattern.md)
 - `[2026-12-03]` [Linux Ss Lsof Network Debug](notes/2026-12-03_1951-linux-ss-lsof-network-debug.md)
 - `[2026-12-03]` [Python Generators Memory](notes/2026-12-03_1612-python-generators-memory.md)
 - `[2026-12-03]` [Security Constant Time Comparison](notes/2026-12-03_1045-security-constant-time-comparison.md)
@@ -13,7 +14,6 @@ A curated collection of daily software engineering notes, code snippets, web dev
 - `[2026-12-02]` [Css Has Selector Patterns](notes/2026-12-02_1513-css-has-selector-patterns.md)
 - `[2026-12-02]` [Security Constant Time Comparison](notes/2026-12-02_1141-security-constant-time-comparison.md)
 - `[2026-12-02]` [Api Cursor Pagination](notes/2026-12-02_0056-api-cursor-pagination.md)
-- `[2026-12-01]` [Python Slots Optimization](notes/2026-12-01_1355-python-slots-optimization.md)
 <!-- RECENT_NOTES_END -->
 
 ## 🛠️ Topics Covered
