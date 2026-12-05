@@ -4,6 +4,7 @@ A curated collection of daily software engineering notes, code snippets, web dev
 
 ## 📌 Recent Notes
 <!-- RECENT_NOTES_START -->
+- `[2026-12-05]` [Python Slots Optimization](notes/2026-12-05_2017-python-slots-optimization.md)
 - `[2026-12-05]` [Python Asyncio Taskgroup](notes/2026-12-05_1638-python-asyncio-taskgroup.md)
 - `[2026-12-05]` [Css Subgrid Card Layouts](notes/2026-12-05_0225-css-subgrid-card-layouts.md)
 - `[2026-12-04]` [Algo Sliding Window Pattern](notes/2026-12-04_0113-algo-sliding-window-pattern.md)
@@ -13,7 +14,6 @@ A curated collection of daily software engineering notes, code snippets, web dev
 - `[2026-12-03]` [Python Generators Memory](notes/2026-12-03_0612-python-generators-memory.md)
 - `[2026-12-02]` [Docker Layer Caching](notes/2026-12-02_2054-docker-layer-caching.md)
 - `[2026-12-02]` [Git Interactive Rebase](notes/2026-12-02_1852-git-interactive-rebase.md)
-- `[2026-12-02]` [Css Has Selector Patterns](notes/2026-12-02_1513-css-has-selector-patterns.md)
 <!-- RECENT_NOTES_END -->
 
 ## 🛠️ Topics Covered
