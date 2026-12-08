@@ -4,6 +4,7 @@ A curated collection of daily software engineering notes, code snippets, web dev
 
 ## 📌 Recent Notes
 <!-- RECENT_NOTES_START -->
+- `[2026-12-08]` [Api Idempotency Keys](notes/2026-12-08_1003-api-idempotency-keys.md)
 - `[2026-12-08]` [Docker Layer Caching](notes/2026-12-08_0352-docker-layer-caching.md)
 - `[2026-12-07]` [Algo Sliding Window Pattern](notes/2026-12-07_1722-algo-sliding-window-pattern.md)
 - `[2026-12-07]` [Api Idempotency Keys](notes/2026-12-07_0151-api-idempotency-keys.md)
@@ -13,7 +14,6 @@ A curated collection of daily software engineering notes, code snippets, web dev
 - `[2026-12-05]` [Python Slots Optimization](notes/2026-12-05_2017-python-slots-optimization.md)
 - `[2026-12-05]` [Python Asyncio Taskgroup](notes/2026-12-05_1638-python-asyncio-taskgroup.md)
 - `[2026-12-05]` [Css Subgrid Card Layouts](notes/2026-12-05_0225-css-subgrid-card-layouts.md)
-- `[2026-12-04]` [Algo Sliding Window Pattern](notes/2026-12-04_0113-algo-sliding-window-pattern.md)
 <!-- RECENT_NOTES_END -->
 
 ## 🛠️ Topics Covered
