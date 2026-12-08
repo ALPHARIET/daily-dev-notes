@@ -1,26 +1,17 @@
 {
-  "current_date": "2026-12-08",
-  "daily_target": 5,
+  "current_date": "2026-12-09",
+  "daily_target": 3,
   "selected_slots": [
-    1,
-    2,
-    3,
+    0,
     4,
     5
   ],
   "completed_slots": [
-    5,
-    1,
-    4
+    5
   ],
-  "commits_today": 3,
-  "total_commits": 196,
+  "commits_today": 1,
+  "total_commits": 197,
   "history": [
-    {
-      "date": "2026-11-08",
-      "commits": 3,
-      "target": 3
-    },
     {
       "date": "2026-11-09",
       "commits": 3,
@@ -165,7 +156,12 @@
       "date": "2026-12-07",
       "commits": 2,
       "target": 3
+    },
+    {
+      "date": "2026-12-08",
+      "commits": 3,
+      "target": 5
     }
   ],
-  "last_commit_time": "2026-12-08T19:13:54.395767+07:00"
+  "last_commit_time": "2026-12-09T02:37:12.522134+07:00"
 }
