@@ -4,6 +4,7 @@ A curated collection of daily software engineering notes, code snippets, web dev
 
 ## 📌 Recent Notes
 <!-- RECENT_NOTES_START -->
+- `[2026-12-09]` [Css Has Selector Patterns](notes/2026-12-09_2023-css-has-selector-patterns.md)
 - `[2026-12-09]` [Ts Satisfies Operator](notes/2026-12-09_0711-ts-satisfies-operator.md)
 - `[2026-12-09]` [Git Interactive Rebase](notes/2026-12-09_0237-git-interactive-rebase.md)
 - `[2026-12-08]` [Css Has Selector Patterns](notes/2026-12-08_1913-css-has-selector-patterns.md)
@@ -13,7 +14,6 @@ A curated collection of daily software engineering notes, code snippets, web dev
 - `[2026-12-07]` [Api Idempotency Keys](notes/2026-12-07_0151-api-idempotency-keys.md)
 - `[2026-12-06]` [Docker Multistage Builds](notes/2026-12-06_2024-docker-multistage-builds.md)
 - `[2026-12-06]` [Git Worktrees Workflow](notes/2026-12-06_1619-git-worktrees-workflow.md)
-- `[2026-12-06]` [Arch Outbox Pattern](notes/2026-12-06_0156-arch-outbox-pattern.md)
 <!-- RECENT_NOTES_END -->
 
 ## 🛠️ Topics Covered
