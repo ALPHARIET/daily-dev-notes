@@ -4,6 +4,7 @@ A curated collection of daily software engineering notes, code snippets, web dev
 
 ## 📌 Recent Notes
 <!-- RECENT_NOTES_START -->
+- `[2026-12-14]` [Css Has Selector Patterns](notes/2026-12-14_1328-css-has-selector-patterns.md)
 - `[2026-12-14]` [Js Abortcontroller Cleanup](notes/2026-12-14_1127-js-abortcontroller-cleanup.md)
 - `[2026-12-14]` [Api Idempotency Keys](notes/2026-12-14_0910-api-idempotency-keys.md)
 - `[2026-12-14]` [Algo Sliding Window Pattern](notes/2026-12-14_0201-algo-sliding-window-pattern.md)
@@ -13,7 +14,6 @@ A curated collection of daily software engineering notes, code snippets, web dev
 - `[2026-12-13]` [Git Worktrees Workflow](notes/2026-12-13_0235-git-worktrees-workflow.md)
 - `[2026-12-12]` [Linux Io Inspection Iotop](notes/2026-12-12_1337-linux-io-inspection-iotop.md)
 - `[2026-12-12]` [Docker Multistage Builds](notes/2026-12-12_0348-docker-multistage-builds.md)
-- `[2026-12-11]` [Algo Sliding Window Pattern](notes/2026-12-11_1340-algo-sliding-window-pattern.md)
 <!-- RECENT_NOTES_END -->
 
 ## 🛠️ Topics Covered
