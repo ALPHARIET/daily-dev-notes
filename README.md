@@ -4,6 +4,7 @@ A curated collection of daily software engineering notes, code snippets, web dev
 
 ## 📌 Recent Notes
 <!-- RECENT_NOTES_START -->
+- `[2026-12-15]` [Python Asyncio Taskgroup](notes/2026-12-15_1753-python-asyncio-taskgroup.md)
 - `[2026-12-15]` [Postgres Composite Indexes](notes/2026-12-15_1050-postgres-composite-indexes.md)
 - `[2026-12-15]` [Ts Discriminated Unions](notes/2026-12-15_0346-ts-discriminated-unions.md)
 - `[2026-12-14]` [Css Has Selector Patterns](notes/2026-12-14_1328-css-has-selector-patterns.md)
@@ -13,7 +14,6 @@ A curated collection of daily software engineering notes, code snippets, web dev
 - `[2026-12-13]` [Js Event Loop Microtasks](notes/2026-12-13_2152-js-event-loop-microtasks.md)
 - `[2026-12-13]` [Api Idempotency Keys](notes/2026-12-13_1327-api-idempotency-keys.md)
 - `[2026-12-13]` [Docker Multistage Builds](notes/2026-12-13_0916-docker-multistage-builds.md)
-- `[2026-12-13]` [Git Worktrees Workflow](notes/2026-12-13_0235-git-worktrees-workflow.md)
 <!-- RECENT_NOTES_END -->
 
 ## 🛠️ Topics Covered
