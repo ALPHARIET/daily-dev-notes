@@ -4,6 +4,7 @@ A curated collection of daily software engineering notes, code snippets, web dev
 
 ## 📌 Recent Notes
 <!-- RECENT_NOTES_START -->
+- `[2026-12-17]` [Python Contextlib Patterns](notes/2026-12-17_1439-python-contextlib-patterns.md)
 - `[2026-12-17]` [Python Functools Caching](notes/2026-12-17_0106-python-functools-caching.md)
 - `[2026-12-16]` [Ts Discriminated Unions](notes/2026-12-16_1947-ts-discriminated-unions.md)
 - `[2026-12-16]` [Python Slots Optimization](notes/2026-12-16_1340-python-slots-optimization.md)
@@ -13,7 +14,6 @@ A curated collection of daily software engineering notes, code snippets, web dev
 - `[2026-12-15]` [Python Asyncio Taskgroup](notes/2026-12-15_1753-python-asyncio-taskgroup.md)
 - `[2026-12-15]` [Postgres Composite Indexes](notes/2026-12-15_1050-postgres-composite-indexes.md)
 - `[2026-12-15]` [Ts Discriminated Unions](notes/2026-12-15_0346-ts-discriminated-unions.md)
-- `[2026-12-14]` [Css Has Selector Patterns](notes/2026-12-14_1328-css-has-selector-patterns.md)
 <!-- RECENT_NOTES_END -->
 
 ## 🛠️ Topics Covered
