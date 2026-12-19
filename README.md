@@ -4,6 +4,7 @@ A curated collection of daily software engineering notes, code snippets, web dev
 
 ## 📌 Recent Notes
 <!-- RECENT_NOTES_START -->
+- `[2026-12-19]` [Python Asyncio Taskgroup](notes/2026-12-19_1659-python-asyncio-taskgroup.md)
 - `[2026-12-19]` [Postgres Composite Indexes](notes/2026-12-19_1348-postgres-composite-indexes.md)
 - `[2026-12-19]` [Postgres Composite Indexes](notes/2026-12-19_0112-postgres-composite-indexes.md)
 - `[2026-12-18]` [Ts Satisfies Operator](notes/2026-12-18_2102-ts-satisfies-operator.md)
@@ -13,7 +14,6 @@ A curated collection of daily software engineering notes, code snippets, web dev
 - `[2026-12-17]` [Security Constant Time Comparison](notes/2026-12-17_2128-security-constant-time-comparison.md)
 - `[2026-12-17]` [Docker Layer Caching](notes/2026-12-17_1756-docker-layer-caching.md)
 - `[2026-12-17]` [Python Contextlib Patterns](notes/2026-12-17_1439-python-contextlib-patterns.md)
-- `[2026-12-17]` [Python Functools Caching](notes/2026-12-17_0106-python-functools-caching.md)
 <!-- RECENT_NOTES_END -->
 
 ## 🛠️ Topics Covered
