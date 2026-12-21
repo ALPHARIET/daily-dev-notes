@@ -4,6 +4,7 @@ A curated collection of daily software engineering notes, code snippets, web dev
 
 ## 📌 Recent Notes
 <!-- RECENT_NOTES_START -->
+- `[2026-12-21]` [Redis Cache Stampede Mutex](notes/2026-12-21_1845-redis-cache-stampede-mutex.md)
 - `[2026-12-21]` [Algo Sliding Window Pattern](notes/2026-12-21_1443-algo-sliding-window-pattern.md)
 - `[2026-12-21]` [Ts Discriminated Unions](notes/2026-12-21_0051-ts-discriminated-unions.md)
 - `[2026-12-20]` [Python Generators Memory](notes/2026-12-20_2033-python-generators-memory.md)
@@ -13,7 +14,6 @@ A curated collection of daily software engineering notes, code snippets, web dev
 - `[2026-12-19]` [Python Asyncio Taskgroup](notes/2026-12-19_1659-python-asyncio-taskgroup.md)
 - `[2026-12-19]` [Postgres Composite Indexes](notes/2026-12-19_1348-postgres-composite-indexes.md)
 - `[2026-12-19]` [Postgres Composite Indexes](notes/2026-12-19_0112-postgres-composite-indexes.md)
-- `[2026-12-18]` [Ts Satisfies Operator](notes/2026-12-18_2102-ts-satisfies-operator.md)
 <!-- RECENT_NOTES_END -->
 
 ## 🛠️ Topics Covered
