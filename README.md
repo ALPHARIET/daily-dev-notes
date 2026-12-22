@@ -4,6 +4,7 @@ A curated collection of daily software engineering notes, code snippets, web dev
 
 ## 📌 Recent Notes
 <!-- RECENT_NOTES_START -->
+- `[2026-12-22]` [Python Contextlib Patterns](notes/2026-12-22_1450-python-contextlib-patterns.md)
 - `[2026-12-22]` [Linux Ss Lsof Network Debug](notes/2026-12-22_0255-linux-ss-lsof-network-debug.md)
 - `[2026-12-21]` [Redis Cache Stampede Mutex](notes/2026-12-21_1845-redis-cache-stampede-mutex.md)
 - `[2026-12-21]` [Algo Sliding Window Pattern](notes/2026-12-21_1443-algo-sliding-window-pattern.md)
@@ -13,7 +14,6 @@ A curated collection of daily software engineering notes, code snippets, web dev
 - `[2026-12-20]` [Docker Multistage Builds](notes/2026-12-20_1356-docker-multistage-builds.md)
 - `[2026-12-20]` [Python Slots Optimization](notes/2026-12-20_0043-python-slots-optimization.md)
 - `[2026-12-19]` [Python Asyncio Taskgroup](notes/2026-12-19_1659-python-asyncio-taskgroup.md)
-- `[2026-12-19]` [Postgres Composite Indexes](notes/2026-12-19_1348-postgres-composite-indexes.md)
 <!-- RECENT_NOTES_END -->
 
 ## 🛠️ Topics Covered
