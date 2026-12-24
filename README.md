@@ -4,6 +4,7 @@ A curated collection of daily software engineering notes, code snippets, web dev
 
 ## 📌 Recent Notes
 <!-- RECENT_NOTES_START -->
+- `[2026-12-25]` [Css Subgrid Card Layouts](notes/2026-12-25_0025-css-subgrid-card-layouts.md)
 - `[2026-12-24]` [Linux Ss Lsof Network Debug](notes/2026-12-24_2155-linux-ss-lsof-network-debug.md)
 - `[2026-12-24]` [Python Asyncio Taskgroup](notes/2026-12-24_1826-python-asyncio-taskgroup.md)
 - `[2026-12-24]` [Git Worktrees Workflow](notes/2026-12-24_0031-git-worktrees-workflow.md)
@@ -13,7 +14,6 @@ A curated collection of daily software engineering notes, code snippets, web dev
 - `[2026-12-22]` [Js Abortcontroller Cleanup](notes/2026-12-22_1830-js-abortcontroller-cleanup.md)
 - `[2026-12-22]` [Python Contextlib Patterns](notes/2026-12-22_1450-python-contextlib-patterns.md)
 - `[2026-12-22]` [Linux Ss Lsof Network Debug](notes/2026-12-22_0255-linux-ss-lsof-network-debug.md)
-- `[2026-12-21]` [Redis Cache Stampede Mutex](notes/2026-12-21_1845-redis-cache-stampede-mutex.md)
 <!-- RECENT_NOTES_END -->
 
 ## 🛠️ Topics Covered
