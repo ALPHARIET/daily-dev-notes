@@ -4,6 +4,7 @@ A curated collection of daily software engineering notes, code snippets, web dev
 
 ## 📌 Recent Notes
 <!-- RECENT_NOTES_START -->
+- `[2026-12-25]` [Python Contextlib Patterns](notes/2026-12-25_2154-python-contextlib-patterns.md)
 - `[2026-12-25]` [Python Generators Memory](notes/2026-12-25_1829-python-generators-memory.md)
 - `[2026-12-25]` [Ts Satisfies Operator](notes/2026-12-25_1457-ts-satisfies-operator.md)
 - `[2026-12-25]` [Css Subgrid Card Layouts](notes/2026-12-25_0025-css-subgrid-card-layouts.md)
@@ -13,7 +14,6 @@ A curated collection of daily software engineering notes, code snippets, web dev
 - `[2026-12-23]` [Redis Cache Stampede Mutex](notes/2026-12-23_2158-redis-cache-stampede-mutex.md)
 - `[2026-12-23]` [Security Constant Time Comparison](notes/2026-12-23_1442-security-constant-time-comparison.md)
 - `[2026-12-23]` [Python Contextlib Patterns](notes/2026-12-23_0039-python-contextlib-patterns.md)
-- `[2026-12-22]` [Js Abortcontroller Cleanup](notes/2026-12-22_1830-js-abortcontroller-cleanup.md)
 <!-- RECENT_NOTES_END -->
 
 ## 🛠️ Topics Covered
