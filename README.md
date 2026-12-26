@@ -4,6 +4,7 @@ A curated collection of daily software engineering notes, code snippets, web dev
 
 ## 📌 Recent Notes
 <!-- RECENT_NOTES_START -->
+- `[2026-12-26]` [Arch Outbox Pattern](notes/2026-12-26_2117-arch-outbox-pattern.md)
 - `[2026-12-26]` [Python Generators Memory](notes/2026-12-26_1756-python-generators-memory.md)
 - `[2026-12-26]` [Security Constant Time Comparison](notes/2026-12-26_1440-security-constant-time-comparison.md)
 - `[2026-12-26]` [Linux Ss Lsof Network Debug](notes/2026-12-26_0022-linux-ss-lsof-network-debug.md)
@@ -13,7 +14,6 @@ A curated collection of daily software engineering notes, code snippets, web dev
 - `[2026-12-25]` [Css Subgrid Card Layouts](notes/2026-12-25_0025-css-subgrid-card-layouts.md)
 - `[2026-12-24]` [Linux Ss Lsof Network Debug](notes/2026-12-24_2155-linux-ss-lsof-network-debug.md)
 - `[2026-12-24]` [Python Asyncio Taskgroup](notes/2026-12-24_1826-python-asyncio-taskgroup.md)
-- `[2026-12-24]` [Git Worktrees Workflow](notes/2026-12-24_0031-git-worktrees-workflow.md)
 <!-- RECENT_NOTES_END -->
 
 ## 🛠️ Topics Covered
