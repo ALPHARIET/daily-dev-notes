@@ -4,6 +4,7 @@ A curated collection of daily software engineering notes, code snippets, web dev
 
 ## 📌 Recent Notes
 <!-- RECENT_NOTES_START -->
+- `[2026-12-27]` [Docker Layer Caching](notes/2026-12-27_1439-docker-layer-caching.md)
 - `[2026-12-27]` [Js Event Loop Microtasks](notes/2026-12-27_0113-js-event-loop-microtasks.md)
 - `[2026-12-26]` [Arch Outbox Pattern](notes/2026-12-26_2117-arch-outbox-pattern.md)
 - `[2026-12-26]` [Python Generators Memory](notes/2026-12-26_1756-python-generators-memory.md)
@@ -13,7 +14,6 @@ A curated collection of daily software engineering notes, code snippets, web dev
 - `[2026-12-25]` [Python Generators Memory](notes/2026-12-25_1829-python-generators-memory.md)
 - `[2026-12-25]` [Ts Satisfies Operator](notes/2026-12-25_1457-ts-satisfies-operator.md)
 - `[2026-12-25]` [Css Subgrid Card Layouts](notes/2026-12-25_0025-css-subgrid-card-layouts.md)
-- `[2026-12-24]` [Linux Ss Lsof Network Debug](notes/2026-12-24_2155-linux-ss-lsof-network-debug.md)
 <!-- RECENT_NOTES_END -->
 
 ## 🛠️ Topics Covered
