@@ -4,6 +4,7 @@ A curated collection of daily software engineering notes, code snippets, web dev
 
 ## 📌 Recent Notes
 <!-- RECENT_NOTES_START -->
+- `[2026-12-29]` [Python Contextlib Patterns](notes/2026-12-29_0737-python-contextlib-patterns.md)
 - `[2026-12-29]` [Css Subgrid Card Layouts](notes/2026-12-29_0056-css-subgrid-card-layouts.md)
 - `[2026-12-28]` [Arch Outbox Pattern](notes/2026-12-28_2000-arch-outbox-pattern.md)
 - `[2026-12-28]` [Python Generators Memory](notes/2026-12-28_1541-python-generators-memory.md)
@@ -13,7 +14,6 @@ A curated collection of daily software engineering notes, code snippets, web dev
 - `[2026-12-27]` [Js Event Loop Microtasks](notes/2026-12-27_0113-js-event-loop-microtasks.md)
 - `[2026-12-26]` [Arch Outbox Pattern](notes/2026-12-26_2117-arch-outbox-pattern.md)
 - `[2026-12-26]` [Python Generators Memory](notes/2026-12-26_1756-python-generators-memory.md)
-- `[2026-12-26]` [Security Constant Time Comparison](notes/2026-12-26_1440-security-constant-time-comparison.md)
 <!-- RECENT_NOTES_END -->
 
 ## 🛠️ Topics Covered
