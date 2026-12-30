@@ -4,6 +4,7 @@ A curated collection of daily software engineering notes, code snippets, web dev
 
 ## 📌 Recent Notes
 <!-- RECENT_NOTES_START -->
+- `[2026-12-31]` [Postgres Composite Indexes](notes/2026-12-31_0059-postgres-composite-indexes.md)
 - `[2026-12-30]` [Docker Layer Caching](notes/2026-12-30_1850-docker-layer-caching.md)
 - `[2026-12-30]` [Python Contextlib Patterns](notes/2026-12-30_1523-python-contextlib-patterns.md)
 - `[2026-12-30]` [Ts Discriminated Unions](notes/2026-12-30_0116-ts-discriminated-unions.md)
@@ -13,7 +14,6 @@ A curated collection of daily software engineering notes, code snippets, web dev
 - `[2026-12-29]` [Css Subgrid Card Layouts](notes/2026-12-29_0056-css-subgrid-card-layouts.md)
 - `[2026-12-28]` [Arch Outbox Pattern](notes/2026-12-28_2000-arch-outbox-pattern.md)
 - `[2026-12-28]` [Python Generators Memory](notes/2026-12-28_1541-python-generators-memory.md)
-- `[2026-12-28]` [Js Event Loop Microtasks](notes/2026-12-28_0005-js-event-loop-microtasks.md)
 <!-- RECENT_NOTES_END -->
 
 ## 🛠️ Topics Covered
