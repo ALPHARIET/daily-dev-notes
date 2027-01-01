@@ -4,6 +4,7 @@ A curated collection of daily software engineering notes, code snippets, web dev
 
 ## 📌 Recent Notes
 <!-- RECENT_NOTES_START -->
+- `[2027-01-01]` [Python Generators Memory](notes/2027-01-01_1944-python-generators-memory.md)
 - `[2027-01-01]` [Js Abortcontroller Cleanup](notes/2027-01-01_1548-js-abortcontroller-cleanup.md)
 - `[2027-01-01]` [Python Functools Caching](notes/2027-01-01_0106-python-functools-caching.md)
 - `[2026-12-31]` [Ts Discriminated Unions](notes/2026-12-31_1915-ts-discriminated-unions.md)
@@ -13,7 +14,6 @@ A curated collection of daily software engineering notes, code snippets, web dev
 - `[2026-12-30]` [Python Contextlib Patterns](notes/2026-12-30_1523-python-contextlib-patterns.md)
 - `[2026-12-30]` [Ts Discriminated Unions](notes/2026-12-30_0116-ts-discriminated-unions.md)
 - `[2026-12-29]` [Algo Sliding Window Pattern](notes/2026-12-29_1927-algo-sliding-window-pattern.md)
-- `[2026-12-29]` [Ts Branded Nominal Types](notes/2026-12-29_1543-ts-branded-nominal-types.md)
 <!-- RECENT_NOTES_END -->
 
 ## 🛠️ Topics Covered
