@@ -4,6 +4,7 @@ A curated collection of daily software engineering notes, code snippets, web dev
 
 ## 📌 Recent Notes
 <!-- RECENT_NOTES_START -->
+- `[2027-01-03]` [Js Abortcontroller Cleanup](notes/2027-01-03_0004-js-abortcontroller-cleanup.md)
 - `[2027-01-02]` [Arch Outbox Pattern](notes/2027-01-02_2139-arch-outbox-pattern.md)
 - `[2027-01-02]` [Python Slots Optimization](notes/2027-01-02_1825-python-slots-optimization.md)
 - `[2027-01-02]` [Js Abortcontroller Cleanup](notes/2027-01-02_1513-js-abortcontroller-cleanup.md)
@@ -13,7 +14,6 @@ A curated collection of daily software engineering notes, code snippets, web dev
 - `[2027-01-01]` [Python Functools Caching](notes/2027-01-01_0106-python-functools-caching.md)
 - `[2026-12-31]` [Ts Discriminated Unions](notes/2026-12-31_1915-ts-discriminated-unions.md)
 - `[2026-12-31]` [Python Functools Caching](notes/2026-12-31_1526-python-functools-caching.md)
-- `[2026-12-31]` [Postgres Composite Indexes](notes/2026-12-31_0059-postgres-composite-indexes.md)
 <!-- RECENT_NOTES_END -->
 
 ## 🛠️ Topics Covered
